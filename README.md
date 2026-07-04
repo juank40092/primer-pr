@@ -9,10 +9,10 @@ push it, and merge a pull request on GitHub.
 
 ## Getting started
 
-1. Clone the repositry.
+1. Clone the repository.
 2. Make a small change.
 3. Open a pull request.
-4. Recieve feedback and merge.
+4. Receive feedback and merge.
 
 ## License
 
